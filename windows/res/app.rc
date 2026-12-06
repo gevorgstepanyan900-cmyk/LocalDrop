@@ -1,0 +1,28 @@
+#include <winresrc.h>
+#define LD_VERSION 1,0,0,0
+#define LD_VERSION_STR "1.0.0.0"
+1 ICON "app.ico"
+1 RT_MANIFEST "app.manifest"
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION LD_VERSION
+ PRODUCTVERSION LD_VERSION
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "LocalDrop - local Wi-Fi file transfer"
+      VALUE "FileVersion", LD_VERSION_STR
+      VALUE "InternalName", "LocalDrop"
+      VALUE "OriginalFilename", "LocalDrop.exe"
+      VALUE "ProductName", "LocalDrop"
+      VALUE "ProductVersion", LD_VERSION_STR
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
