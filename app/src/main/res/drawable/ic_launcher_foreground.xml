@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-    <!-- a monitor with a mouse pointer, inside the 66 dp safe zone -->
-    <path android:strokeColor="#FFFFFF" android:strokeWidth="4" android:fillColor="#00000000"
-        android:pathData="M33,35 L75,35 C77,35 78,36 78,38 L78,64 C78,66 77,67 75,67 L33,67 C31,67 30,66 30,64 L30,38 C30,36 31,35 33,35 Z" />
-    <path android:fillColor="#FFFFFF" android:pathData="M51,67 L57,67 L57,73 L51,73 Z M42,73 L66,73 L66,77 L42,77 Z" />
-    <path android:fillColor="#FFFFFF" android:pathData="M51,41 L51,60 L56,55.5 L59.5,62.5 L63,61 L59.6,54 L66,54 Z" />
-</vector>
